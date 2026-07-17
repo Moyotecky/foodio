@@ -8,7 +8,7 @@ Created with ❤️ by Moyosoluwalorn David ALlabi
 - It uses [Tailwind CSS](https://tailwindcss.com/)
 - The application is generated in [TypeScript](https://www.typescriptlang.org/).
 
-## Pre-requisites
+## Pre-requisites 
 
 - [git](https://git-scm.com/) - v2.13 or greater
 - [NodeJS](https://nodejs.org/en/) - v16 or greater
