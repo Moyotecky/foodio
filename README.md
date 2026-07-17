@@ -22,7 +22,7 @@ Created with ❤️ by Moyosoluwalorn David ALlabi
 
 ## .env file
 
-This file contains various environment variables that you can configure.
+This file contains various environment variables that you can configure. 
 
 ## Folder Structure
 
